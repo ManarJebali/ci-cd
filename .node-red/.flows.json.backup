@@ -1,0 +1,69 @@
+[
+    {
+        "id": "6841c2ffe202de50",
+        "type": "tab",
+        "label": "Flux 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f1bde85aab6da527",
+        "type": "inject",
+        "z": "6841c2ffe202de50",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "MY NAME IS MANAR",
+        "payloadType": "str",
+        "x": 320,
+        "y": 600,
+        "wires": [
+            [
+                "b3e480d1bff5570d"
+            ]
+        ]
+    },
+    {
+        "id": "e5fd1d1168a62e3e",
+        "type": "debug",
+        "z": "6841c2ffe202de50",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "b3e480d1bff5570d",
+        "type": "manar",
+        "z": "6841c2ffe202de50",
+        "name": "",
+        "x": 550,
+        "y": 600,
+        "wires": [
+            [
+                "e5fd1d1168a62e3e"
+            ]
+        ]
+    }
+]

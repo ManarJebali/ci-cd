@@ -1,0 +1,13 @@
+{
+    "name": "node-red-project",
+    "description": "A Node-RED Project",
+    "version": "0.0.1",
+    "private": true,
+    "dependencies": {
+        "node-red-contrib-iss-location": "~4.6.1",
+        "node-red-contrib-manar": "file:../Desktop/work/node-red-contrib-manar",
+        "node-red-contrib-mongodb4": "~3.4.0",
+        "node-red-contrib-web-worldmap": "~5.6.1",
+        "node-red-dashboard": "~3.6.6"
+    }
+}
